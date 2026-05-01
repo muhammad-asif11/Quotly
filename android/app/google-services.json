@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "955210654164",
+    "project_id": "quotly-237d7",
+    "storage_bucket": "quotly-237d7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:955210654164:android:c4abf24e0f5431e26b7641",
+        "android_client_info": {
+          "package_name": "com.quoteexplorer"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAv3HnEkQ7jqvxwCzQIOegyoR9j7S26M_s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
